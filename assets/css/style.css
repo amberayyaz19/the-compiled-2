@@ -1,0 +1,116 @@
+body {
+    background-color: #fce2b6;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main {
+    border: 1px solid black;
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+#main-div-row1 {
+    border: 1px solid blue;
+    width: 100%;
+    height: 60%;
+    background-color: green;
+    display: flex;
+}
+
+
+#main-div-row2 {
+    flex-grow: 1;
+    display: flex;
+    gap: 8px;
+}
+#main-div-row2-row1 {
+  background-color: #ffa503;
+  width: 20%;
+  height: 100%;
+}
+
+ #main-div-row2-row2 {
+    background-color: #f50e69;
+    flex-grow: 1;
+ }
+
+#main-div-row1-col2-col1 {
+    background-color: #1c7c9c;
+    width: 100%;
+    height: 30%;
+ }
+
+ #main-div-row1-col2 {
+    width: 20%;
+    height: 100%;
+ }
+
+ #main-div-row1-col1 {
+    background-color: white;
+    width: 80%;
+    height: 100%;
+ }
+
+ * {
+    box-sizing: border-box;
+ }
+
+ #main-div-row1-col2-col2 {
+    background-color: #24dbc6;
+    width: 100%;
+    height: 70%;
+ }
+
+ #main-div-row1-col1-col1 {
+    background-color: black;
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+ }
+
+ #main-div-row1-col1-col1-col1 {
+    background-color: #1c7c9c;
+    width: 100%;
+    height: 40%;
+ }
+ #main-div-row1-col1-col1-col2 {
+ background-color: #24dbc6;
+ width: 100%;
+ height: 60%;
+ }
+
+
+ #main-div-row1-col1-col2 {
+    background-color: red;
+    width: 100%;
+    height: 100%;
+ }
+ 
+ #main-div-row1-col1 {
+    display: flex;
+ }
+
+ #main-div-row1-col1-col2-col1 {
+    background-color: #ffa503;
+    width: 100%;
+    height: 33.3%;
+ }
+
+  #main-div-row1-col1-col2-col2 {
+    background-color: #f50e68;
+    width: 100%;
+    height: 33.3%;
+ }
+
+  #main-div-row1-col1-col2-col3 {
+    background-color: #1c7c9c;
+    width: 100%;
+    height: 33.3%;
+ }
